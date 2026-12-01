@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDPhotoApp Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --paper: #ffffff;
+      --ink: #172033;
+      --muted: #5c667a;
+      --line: #dfe4ee;
+      --accent: #0b74de;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(880px, calc(100% - 32px)); margin: 32px auto; padding: 32px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; }
+    h1 { margin: 0 0 6px; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; }
+    h2 { margin: 32px 0 8px; font-size: 22px; line-height: 1.25; }
+    p { margin: 10px 0; }
+    .updated { margin: 0 0 24px; color: var(--muted); }
+    .summary { padding: 16px; border-left: 4px solid var(--accent); background: #eef6ff; border-radius: 6px; }
+    ul { padding-left: 22px; }
+    li { margin: 8px 0; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>IDPhotoApp Privacy Policy</h1>
+    <p class="updated">Last updated: November 30, 2026</p>
+    <p class="summary">IDPhotoApp is an on-device ID photo editor. User-selected photos, face position data, and person segmentation masks are processed locally on the user's device and are not uploaded, retained, sold, or shared with third parties.</p>
+    <h2>Photos and Exported Images</h2>
+    <p>IDPhotoApp accesses the photo library only when the user chooses a photo to edit or chooses to save an exported image. User-selected photos are processed locally on the device for cropping, background replacement, compression, print layout, and export.</p>
+    <p>Exported images are saved to the user's photo library only when the user chooses to save them. IDPhotoApp does not upload selected photos or exported images to a server.</p>
+    <h2>Face Data</h2>
+    <p>IDPhotoApp uses Apple Vision on the user's device to locate one face in a user-selected photo and to generate a person segmentation mask. The app uses the face rectangle, eye line, chin point, and segmentation mask only to compose an ID photo: automatic cropping, head alignment, background replacement, clothing-template positioning, preview rendering, and export.</p>
+    <p>IDPhotoApp does not perform face recognition, identity matching, biometric identification, authentication, or comparison against any database.</p>
+    <h2>Face Data Retention</h2>
+    <p>IDPhotoApp does not retain face data.</p>
+    <p>Face geometry and segmentation masks are kept only in device memory during the current edit session. They are stored temporarily in memory so the app does not need to run face detection and segmentation again for every background, clothing, or adjustment change. This temporary in-memory use is necessary to provide fast local editing and preview rendering.</p>
+    <p>The temporary face geometry and segmentation mask are discarded when the user leaves or closes the editor. They are not written to disk, saved to the photo library, uploaded to a server, or stored indefinitely.</p>
+    <h2>Face Data Sharing</h2>
+    <p>IDPhotoApp does not share face data with third parties.</p>
+    <p>The app does not send photos, face landmarks, face geometry, segmentation masks, biometric data, or generated images to any server or third-party service. Because no third party receives face data from IDPhotoApp, no third party stores face data from IDPhotoApp.</p>
+    <p>The app uses StoreKit for the optional Pro in-app purchase. StoreKit does not receive the user's photo or face data from this app.</p>
+    <h2>Data Collection and Tracking</h2>
+    <p>The app does not use photos, face data, or exported images for advertising. The iOS app uses Google AdMob to display ads, and does not intentionally provide these photos or face data to the advertising SDK. Google may process information such as IP address, device identifiers, approximate location, advertising impressions and interactions, and performance or diagnostic data to provide, measure, and improve advertising and services. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Where applicable, the app presents privacy choices before requesting ads and provides an advertising privacy options control when required.</p>
+    <h2>User Control</h2>
+    <ul>
+      <li>Users choose whether to select a photo.</li>
+      <li>Users choose whether to save exported images to the photo library.</li>
+      <li>Temporary editing data is discarded when the editor is closed.</li>
+      <li>Users can manage photo library permissions in iOS Settings.</li>
+    </ul>
+    <h2>Contact</h2>
+    <p>For privacy questions about IDPhotoApp, contact the developer through the support contact listed in App Store Connect.</p>
+    <footer>This policy applies to IDPhotoApp for iOS.</footer>
+  </main>
+</body>
+</html>
